@@ -23,3 +23,5 @@ go.work.sum
 
 # Built application binary
 notes
+node_modules/
+bin/

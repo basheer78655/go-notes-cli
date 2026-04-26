@@ -1,0 +1,31 @@
+{
+  "name": "go-notes-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI/TUI note-taking app.",
+  "main": "index.js",
+  "bin": {
+    "notes": "bin/notes"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/basheer78655/go-notes-cli.git"
+  },
+  "keywords": [
+    "cli",
+    "tui",
+    "notes",
+    "markdown"
+  ],
+  "author": "basheer78655",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/basheer78655/go-notes-cli/issues"
+  },
+  "homepage": "https://github.com/basheer78655/go-notes-cli#readme",
+  "dependencies": {
+    "tar": "^6.2.0"
+  }
+}
